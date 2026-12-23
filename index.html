@@ -1,0 +1,2776 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موها استدیو | آموزش رایگان و فروش دوره‌های تدوین (mohastudio)</title>
+  <meta name="description" content="موها استدیو (mohastudio) - آکادمی تخصصی آموزش رایگان و کاربردی تدوین ویدیو، فروش دوره‌های جامع تدوین، ریلز اینستاگرام و یوتیوب در مشهد و سراسر ایران." />
+  <meta name="keywords" content="موها استدیو, mohastudio, آموزش تدوین, آموزش رایگان تدوین, دوره تدوین ریلز, دوره جامع تدوین, ادیت ویدیو, مشهد" />
+  <meta property="og:title" content="موها استدیو | آموزش رایگان و فروش دوره‌های تدوین" />
+  <meta property="og:description" content="خدمات آموزشی تدوین کاربردی ویژه فعالان شبکه‌های اجتماعی — آموزش رایگان + فروش دوره‌های تخصصی" />
+  <meta property="og:type" content="website" />
+
+  <!-- JSON-LD Schema for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "موها استدیو (mohastudio)",
+    "description": "خدمات آموزشی تدوین، آموزش‌های رایگان و کاربردی و فروش دوره‌های تخصصی تدوین ویدیو",
+    "telephone": "+989309842964",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "مشهد",
+      "addressCountry": "IR"
+    },
+    "sameAs": [
+      "https://instagram.com/smohammadjavadm"
+    ]
+  }
+  </script>
+
+  <!-- Vazirmatn Font (Official Persian Readable Font) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0B1324;
+      --bg-dark-card: #121D33;
+      --bg-dark-border: #1E2D4A;
+      --bg-white: #FFFFFF;
+      --bg-light: #F4F6FA;
+      --border-light: #E2E8F0;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --text-on-dark: #F8FAFC;
+      --text-on-dark-muted: #94A3B8;
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --primary-soft: #EFF6FF;
+      --success: #16A34A;
+      --danger: #DC2626;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --container: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-dark);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-outline-light {
+      border: 1px solid #334155;
+      color: var(--text-on-dark);
+      background-color: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-outline-light:hover {
+      border-color: #64748B;
+      background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-outline-dark {
+      border: 1px solid var(--border-light);
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* Header / Navbar */
+    .navbar {
+      background-color: var(--bg-dark);
+      border-bottom: 1px solid var(--bg-dark-border);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-on-dark);
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .brand-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-on-dark-muted);
+      letter-spacing: 0.5px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #CBD5E1;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #FFFFFF;
+      border-bottom-color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-dark-card);
+      border: 1px solid var(--bg-dark-border);
+      color: #E2E8F0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -6px;
+      left: -6px;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .mobile-nav {
+      display: none;
+      background-color: var(--bg-dark-card);
+      border-bottom: 1px solid var(--bg-dark-border);
+      padding: 16px 20px;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav a {
+      display: block;
+      color: #E2E8F0;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.95rem;
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: none;
+    }
+
+    /* Hero Section (Dark) */
+    .hero {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 64px 0 76px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.38;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-on-dark-muted);
+      margin-bottom: 28px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--bg-dark-border);
+    }
+
+    .hero-stat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: #CBD5E1;
+    }
+
+    .hero-stat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--primary);
+    }
+
+    .hero-visual {
+      background-color: var(--bg-dark-card);
+      border: 1px solid var(--bg-dark-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-visual svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Sections Shared */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-white {
+      background-color: var(--bg-white);
+    }
+
+    .section-light {
+      background-color: var(--bg-light);
+    }
+
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-header.centered {
+      text-align: center;
+    }
+
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-size: 1.65rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .section-title-accent {
+      width: 48px;
+      height: 3px;
+      background-color: var(--primary);
+      border-radius: 2px;
+      margin-top: 10px;
+    }
+
+    .section-header.centered .section-title-accent {
+      margin: 10px auto 0;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .section-dark .section-desc {
+      color: var(--text-on-dark-muted);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background-color: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .service-link {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .service-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Courses Store */
+    .store-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-tab {
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+      color: var(--text-muted);
+    }
+
+    .filter-tab.active,
+    .filter-tab:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 260px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--primary);
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94A3B8;
+      pointer-events: none;
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .course-card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background-color: #0F172A;
+      overflow: hidden;
+    }
+
+    .course-thumb svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .course-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background-color: rgba(11, 19, 36, 0.85);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .course-badge.free {
+      background-color: var(--success);
+    }
+
+    .course-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .course-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .course-title {
+      font-size: 1.06rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-dark);
+    }
+
+    .course-excerpt {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .course-price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+      margin-bottom: 14px;
+    }
+
+    .course-price {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .course-price.free {
+      color: var(--success);
+    }
+
+    .course-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    /* Portfolio & Gallery (Dark) */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .portfolio-card {
+      background-color: var(--bg-dark-card);
+      border: 1px solid var(--bg-dark-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .portfolio-card:hover {
+      border-color: var(--primary);
+    }
+
+    .portfolio-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+
+    .portfolio-thumb svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .play-circle {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(11, 19, 36, 0.35);
+    }
+
+    .play-icon-wrap {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portfolio-info {
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .portfolio-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .portfolio-tag {
+      font-size: 0.78rem;
+      color: #93C5FD;
+      background-color: rgba(37, 99, 235, 0.16);
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* About & Team */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .about-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .highlight-item {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      text-align: center;
+    }
+
+    .highlight-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+    }
+
+    .highlight-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .team-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .team-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .team-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: var(--bg-dark);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .team-card h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .team-role {
+      font-size: 0.84rem;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .team-bio {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact & Consultation */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-card, .form-card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .contact-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .social-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .social-chip {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      color: var(--text-dark);
+    }
+
+    .social-chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .form-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 12px;
+    }
+
+    .form-tab {
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .form-tab.active {
+      background-color: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      font-size: 0.92rem;
+      outline: none;
+      background-color: #FFFFFF;
+    }
+
+    .form-control:focus {
+      border-color: var(--primary);
+    }
+
+    textarea.form-control {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-top: 1px solid var(--bg-dark-border);
+      padding: 52px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--bg-dark-border);
+    }
+
+    .footer h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-on-dark-muted);
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-meta {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-on-dark-muted);
+    }
+
+    .footer-socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-dark-card);
+      border: 1px solid var(--bg-dark-border);
+      color: #CBD5E1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .footer-social-btn:hover {
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-on-dark-muted);
+    }
+
+    /* Modals & Drawers */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(11, 19, 36, 0.65);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .overlay.open {
+      display: flex;
+    }
+
+    .modal {
+      background-color: var(--bg-white);
+      color: var(--text-dark);
+      width: 100%;
+      max-width: 620px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      background-color: #FFFFFF;
+      z-index: 2;
+    }
+
+    .modal-header h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+
+    .close-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body {
+      padding: 22px;
+    }
+
+    /* Cart Drawer */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(11, 19, 36, 0.6);
+      z-index: 1000;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-overlay.open {
+      display: flex;
+    }
+
+    .drawer {
+      width: 100%;
+      max-width: 420px;
+      background-color: var(--bg-white);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -8px 0 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+    }
+
+    .drawer-footer {
+      padding: 18px 20px;
+      border-top: 1px solid var(--border-light);
+      background-color: var(--bg-light);
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .cart-item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .cart-item-price {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .discount-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .summary-total {
+      font-size: 1.05rem;
+      font-weight: 800;
+      border-top: 1px solid var(--border-light);
+      padding-top: 10px;
+      margin-top: 8px;
+      margin-bottom: 14px;
+    }
+
+    /* Chat Widget */
+    .chat-fab {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      z-index: 950;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+    }
+
+    .chat-fab:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .chat-box {
+      position: fixed;
+      bottom: 80px;
+      left: 22px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.22);
+      z-index: 950;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-box.open {
+      display: flex;
+    }
+
+    .chat-head {
+      background-color: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .chat-messages {
+      padding: 14px;
+      height: 250px;
+      overflow-y: auto;
+      background-color: var(--bg-light);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .chat-msg {
+      max-width: 85%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+
+    .chat-msg.bot {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-light);
+      align-self: flex-start;
+    }
+
+    .chat-msg.user {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      align-self: flex-end;
+    }
+
+    .chat-quick {
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background-color: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .chat-quick button {
+      font-size: 0.76rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .chat-input-row {
+      display: flex;
+      gap: 8px;
+      padding: 10px;
+      border-top: 1px solid var(--border-light);
+      background-color: #FFFFFF;
+    }
+
+    .chat-input-row input {
+      flex: 1;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.86rem;
+      outline: none;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      z-index: 1200;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      display: none;
+    }
+
+    .toast.show {
+      display: block;
+    }
+
+    .syllabus-list {
+      list-style: none;
+      margin: 14px 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .syllabus-list li {
+      padding: 10px 12px;
+      background-color: var(--bg-light);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .panel-tab {
+      padding: 8px 14px;
+      border-radius: 8px;
+      background-color: var(--bg-light);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .panel-tab.active {
+      background-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background-color: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .services-grid,
+      .courses-grid,
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .services-grid,
+      .courses-grid,
+      .portfolio-grid,
+      .form-row,
+      .about-highlights {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 44px 0 54px;
+      }
+      .section {
+        padding: 52px 0;
+      }
+      .nav-actions .btn-text-hide {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="موها استدیو">
+        <!-- برای استفاده از فایل PNG لوگوی اصلی، می‌توانید تگ svg زیر را با <img src="logo.png" alt="موها استدیو" width="42" height="42"> جایگزین کنید -->
+        <div class="brand-logo">
+          <svg viewBox="0 0 44 44" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="28" height="28" rx="6" fill="#2563EB"/>
+            <polygon points="30,17 42,10 42,34 30,27" fill="#3B82F6"/>
+            <polygon points="13,16 23,22 13,28" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">موها استدیو</span>
+          <span class="brand-sub">mohastudio</span>
+        </div>
+      </a>
+
+      <nav aria-label="منوی اصلی">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">صفحه اصلی</a></li>
+          <li><a href="#store">فروشگاه</a></li>
+          <li><a href="#services">خدمات</a></li>
+          <li><a href="#portfolio">نمونه‌کارها</a></li>
+          <li><a href="#about">درباره ما</a></li>
+          <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openCartBtn" aria-label="سبد خرید">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="btn btn-primary btn-sm" id="openAccountBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span id="accountBtnLabel">ورود / ثبت‌نام</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home">صفحه اصلی</a>
+      <a href="#store">فروشگاه دوره‌ها</a>
+      <a href="#services">معرفی خدمات</a>
+      <a href="#portfolio">نمونه‌کارها و گالری</a>
+      <a href="#about">درباره ما و تیم ما</a>
+      <a href="#contact">درخواست مشاوره و تماس با ما</a>
+    </div>
+  </header>
+
+  <!-- Hero Section (Dark) -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1 class="hero-title">آموزش رایگان و فروش دوره‌های تدوین</h1>
+        <p class="hero-subtitle">
+          خدمات آموزشی تدوین کاربردی ویژه فعالان شبکه‌های اجتماعی؛ یادگیری سریع، پروژه‌محور و قابل استفاده در بازار کار سراسر ایران.
+        </p>
+        <div class="hero-actions">
+          <a href="#store" class="btn btn-primary">
+            مشاهده دوره‌ها
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline-light">درخواست مشاوره</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item"><span class="hero-stat-dot"></span> آموزش‌های رایگان و کاربردی</div>
+          <div class="hero-stat-item"><span class="hero-stat-dot"></span> دسترسی آنی به فایل‌ها پس از پرداخت</div>
+          <div class="hero-stat-item"><span class="hero-stat-dot"></span> پشتیبانی آموزشی مستقیم</div>
+        </div>
+      </div>
+
+      <!-- Crisp Studio Video Editing Workstation Illustration (Works 100% offline & fast) -->
+      <div class="hero-visual" aria-label="میز تدوین حرفه‌ای موها استدیو">
+        <svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bgRoom" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1E293B"/>
+              <stop offset="100%" stop-color="#0F172A"/>
+            </linearGradient>
+            <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1D4ED8"/>
+              <stop offset="50%" stop-color="#0EA5E9"/>
+              <stop offset="100%" stop-color="#312E81"/>
+            </linearGradient>
+            <linearGradient id="deskGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#5C4033"/>
+              <stop offset="100%" stop-color="#3B271E"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="420" fill="url(#bgRoom)"/>
+          <!-- Soft warm studio lamp glow -->
+          <circle cx="545" cy="110" r="95" fill="#F59E0B" opacity="0.10"/>
+          <!-- Desk surface -->
+          <polygon points="0,335 640,335 640,420 0,420" fill="url(#deskGrad)"/>
+          <rect x="0" y="335" width="640" height="6" fill="#7C5845"/>
+          <!-- Left Studio Monitor Speaker -->
+          <rect x="44" y="210" width="68" height="122" rx="8" fill="#111827" stroke="#334155" stroke-width="2"/>
+          <circle cx="78" cy="245" r="14" fill="#1F2937" stroke="#475569" stroke-width="2"/>
+          <circle cx="78" cy="292" r="22" fill="#1F2937" stroke="#475569" stroke-width="2"/>
+          <circle cx="78" cy="292" r="8" fill="#334155"/>
+          <!-- Right Studio Monitor Speaker -->
+          <rect x="528" y="210" width="68" height="122" rx="8" fill="#111827" stroke="#334155" stroke-width="2"/>
+          <circle cx="562" cy="245" r="14" fill="#1F2937" stroke="#475569" stroke-width="2"/>
+          <circle cx="562" cy="292" r="22" fill="#1F2937" stroke="#475569" stroke-width="2"/>
+          <circle cx="562" cy="292" r="8" fill="#334155"/>
+          <!-- Monitor Stand -->
+          <rect x="292" y="290" width="56" height="44" fill="#334155"/>
+          <rect x="255" y="328" width="130" height="10" rx="4" fill="#475569"/>
+          <!-- Main Editing Display -->
+          <rect x="132" y="44" width="376" height="252" rx="12" fill="#090D16" stroke="#334155" stroke-width="3"/>
+          <rect x="144" y="56" width="352" height="222" rx="6" fill="#0F172A"/>
+          <!-- Editing Software Top Bar -->
+          <rect x="144" y="56" width="352" height="20" rx="4" fill="#1E293B"/>
+          <circle cx="158" cy="66" r="3.5" fill="#EF4444"/>
+          <circle cx="170" cy="66" r="3.5" fill="#F59E0B"/>
+          <circle cx="182" cy="66" r="3.5" fill="#22C55E"/>
+          <rect x="280" y="62" width="80" height="7" rx="3" fill="#475569"/>
+          <!-- Media Bin (Left) -->
+          <rect x="150" y="82" width="86" height="104" rx="4" fill="#162033"/>
+          <rect x="156" y="88" width="34" height="22" rx="3" fill="#2563EB" opacity="0.7"/>
+          <rect x="196" y="88" width="34" height="22" rx="3" fill="#0EA5E9" opacity="0.6"/>
+          <rect x="156" y="116" width="34" height="22" rx="3" fill="#F59E0B" opacity="0.6"/>
+          <rect x="196" y="116" width="34" height="22" rx="3" fill="#6366F1" opacity="0.7"/>
+          <rect x="156" y="144" width="74" height="8" rx="2" fill="#334155"/>
+          <rect x="156" y="158" width="56" height="8" rx="2" fill="#334155"/>
+          <!-- Preview Monitor (Center-Right) -->
+          <rect x="242" y="82" width="176" height="104" rx="4" fill="url(#screenGlow)"/>
+          <polygon points="318,118 348,134 318,150" fill="#FFFFFF" opacity="0.92"/>
+          <rect x="252" y="170" width="156" height="6" rx="3" fill="rgba(15,23,42,0.5)"/>
+          <rect x="252" y="170" width="88" height="6" rx="3" fill="#FFFFFF"/>
+          <!-- Color Wheels / Effects Panel (Right) -->
+          <rect x="424" y="82" width="66" height="104" rx="4" fill="#162033"/>
+          <circle cx="457" cy="108" r="14" fill="none" stroke="#38BDF8" stroke-width="3"/>
+          <circle cx="457" cy="148" r="14" fill="none" stroke="#F59E0B" stroke-width="3"/>
+          <rect x="434" y="170" width="46" height="6" rx="3" fill="#2563EB"/>
+          <!-- Timeline Area -->
+          <rect x="150" y="192" width="340" height="80" rx="4" fill="#111827"/>
+          <!-- Video Track 2 -->
+          <rect x="172" y="202" width="78" height="14" rx="3" fill="#8B5CF6"/>
+          <rect x="260" y="202" width="112" height="14" rx="3" fill="#3B82F6"/>
+          <rect x="380" y="202" width="90" height="14" rx="3" fill="#06B6D4"/>
+          <!-- Video Track 1 -->
+          <rect x="160" y="222" width="134" height="16" rx="3" fill="#2563EB"/>
+          <rect x="300" y="222" width="102" height="16" rx="3" fill="#1D4ED8"/>
+          <rect x="408" y="222" width="70" height="16" rx="3" fill="#2563EB"/>
+          <!-- Audio Track -->
+          <rect x="160" y="244" width="318" height="18" rx="3" fill="#065F46"/>
+          <path d="M168 253 L180 248 L192 257 L208 247 L226 258 L244 249 L262 256 L284 248 L310 258 L334 247 L358 257 L384 248 L412 256 L442 249 L468 255" stroke="#34D399" stroke-width="2" fill="none"/>
+          <!-- Playhead -->
+          <line x1="316" y1="192" x2="316" y2="272" stroke="#EF4444" stroke-width="2"/>
+          <polygon points="311,192 321,192 316,199" fill="#EF4444"/>
+          <!-- Keyboard & Editing Console -->
+          <rect x="220" y="352" width="190" height="28" rx="5" fill="#1E293B" stroke="#475569"/>
+          <rect x="230" y="359" width="170" height="14" rx="2" fill="#334155"/>
+          <rect x="136" y="348" width="66" height="34" rx="5" fill="#111827" stroke="#475569"/>
+          <circle cx="156" cy="365" r="9" fill="#2563EB"/>
+          <circle cx="182" cy="365" r="9" fill="#334155"/>
+          <rect x="434" y="356" width="38" height="22" rx="10" fill="#1E293B" stroke="#475569"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (White) -->
+  <section id="services" class="section section-white">
+    <div class="container">
+      <div class="section-header centered">
+        <h2 class="section-title">معرفی خدمات</h2>
+        <p class="section-desc">مسیر یادگیری تدوین از صفر تا درآمدزایی با تمرکز بر آموزش‌های رایگان و دوره‌های کاربردی</p>
+        <div class="section-title-accent"></div>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <polygon points="10 8 15 10 10 12 10 8" fill="currentColor"></polygon>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3>آموزش‌های رایگان</h3>
+          <p>مجموعه آموزش‌های رایگان و کاربردی تدوین برای شروع سریع، رفع اشکالات رایج و آشنایی با سبک تدریس موها استدیو.</p>
+          <button class="service-link" onclick="filterCoursesFromService('free')">مشاهده آموزش‌های رایگان ←</button>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <h3>دوره‌های تخصصی تدوین</h3>
+          <p>دوره‌های جامع از مقدماتی تا پیشرفته ویژه ریلز، یوتیوب و تیزر تبلیغاتی همراه با فایل‌های تمرینی و پشتیبانی.</p>
+          <button class="service-link" onclick="filterCoursesFromService('all')">مشاهده دوره‌ها ←</button>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h3>مشاوره و پروژه</h3>
+          <p>دریافت مشاوره تخصصی برای انتخاب مسیر یادگیری تدوین، ارتقای کیفیت ویدیوهای سوشال‌مدیا و سفارش پروژه‌های تدوین.</p>
+          <a href="#contact" class="service-link">درخواست مشاوره ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Store Section (Light Gray) -->
+  <section id="store" class="section section-light">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">فروشگاه دوره‌ها</h2>
+          <p class="section-desc">جدیدترین دوره‌های آموزشی تدوین و آموزش‌های رایگان — با امکان استفاده از کد تخفیف <strong style="color:var(--primary)">MOHA20</strong></p>
+        </div>
+        <button class="btn btn-outline-dark btn-sm" onclick="openAccountModal('admin')">+ افزودن دوره جدید (پیش‌نمایش پنل مدیر)</button>
+      </div>
+
+      <div class="store-controls">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-cat="all">همه دوره‌ها</button>
+          <button class="filter-tab" data-cat="free">آموزش رایگان</button>
+          <button class="filter-tab" data-cat="reels">تدوین ریلز و سوشال</button>
+          <button class="filter-tab" data-cat="pro">دوره‌های جامع</button>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="courseSearch" placeholder="جستجو در نام یا موضوع دوره..." />
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+      </div>
+
+      <div class="courses-grid" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Portfolio & Gallery Section (Dark) -->
+  <section id="portfolio" class="section section-dark">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">نمونه‌کارها و گالری</h2>
+          <p class="section-desc">گزیده‌ای از پروژه‌های تدوین‌شده و خروجی‌های آموزشی موها استدیو — برای مشاهده جزئیات پروژه کلیک کنید</p>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- About & Team Section (White) -->
+  <section id="about" class="section section-white">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-box">
+          <h2 class="section-title">درباره موها استدیو</h2>
+          <div class="section-title-accent" style="margin-bottom:18px;"></div>
+          <p style="color:var(--text-muted); margin-bottom:14px;">
+            <strong>موها استدیو (mohastudio)</strong> با بیش از ۲ سال سابقه فعالیت تخصصی در شهر <strong>مشهد</strong> و ارائه خدمات آموزشی به سراسر ایران، با هدف آموزش ساده، کاربردی و بدون حاشیه تدوین ویدیو شکل گرفته است.
+          </p>
+          <p style="color:var(--text-muted);">
+            مهم‌ترین مزیت ما ارائه آموزش‌های رایگان و کاربردی در کنار دوره‌های جامع پروژه‌محور است تا فعالان شبکه‌های اجتماعی و علاقه‌مندان تدوین بتوانند در کوتاه‌ترین زمان به خروجی حرفه‌ای برسند.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num">+۲ سال</span>
+              <span class="highlight-label">سابقه فعالیت تخصصی</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">سراسر ایران</span>
+              <span class="highlight-label">دسترسی آنلاین دوره‌ها</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">۱۰۰٪ کاربردی</span>
+              <span class="highlight-label">پروژه‌محور و به‌روز</span>
+            </div>
+          </div>
+
+          <button class="btn btn-outline-dark" id="downloadCatalogBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            دانلود فایل معرفی برند و کاتالوگ دوره‌ها
+          </button>
+        </div>
+
+        <div>
+          <h3 style="font-size:1.3rem; font-weight:800; margin-bottom:16px;">تیم ما</h3>
+          <div class="team-list">
+            <div class="team-card">
+              <div class="team-avatar">م‌ج</div>
+              <div>
+                <h4>سید محمدجواد موسوی</h4>
+                <div class="team-role">بنیان‌گذار و مدرس اصلی تدوین</div>
+                <p class="team-bio">متخصص تدوین ویدیوهای سوشال‌مدیا، تیزرهای تبلیغاتی و طراحی مسیر آموزشی کاربردی برای هنرجویان.</p>
+              </div>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar" style="background-color:#1E3A8A;">پ</div>
+              <div>
+                <h4>تیم پشتیبانی و رفع اشکال</h4>
+                <div class="team-role">پاسخگویی و بررسی تمرین‌ها</div>
+                <p class="team-bio">همراهی مستمر با هنرجویان در تمام مراحل یادگیری، بررسی پروژه‌های تمرینی و ارسال بازخورد تخصصی.</p>
+              </div>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar" style="background-color:#334155;">ت</div>
+              <div>
+                <h4>تیم تولید محتوای آموزشی</h4>
+                <div class="team-role">آماده‌سازی آموزش‌های رایگان و فایل‌های تمرینی</div>
+                <p class="team-bio">تدوین جزوه‌ها، فوتیج‌های خام تمرینی و آموزش‌های رایگان هفتگی در اینستاگرام، یوتیوب و تلگرام.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation & Contact Section (Light Gray) -->
+  <section id="contact" class="section section-light">
+    <div class="container">
+      <div class="section-header centered">
+        <h2 class="section-title">درخواست مشاوره و تماس با ما</h2>
+        <p class="section-desc">برای انتخاب دوره مناسب، مشاوره تخصصی یا ارتباط با تیم موها استدیو فرم زیر را تکمیل کنید</p>
+        <div class="section-title-accent"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 style="font-size:1.15rem; font-weight:800; margin-bottom:12px;">راه‌های ارتباطی موها استدیو</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <div style="font-weight:700; font-size:0.92rem;">شماره تماس و پشتیبانی</div>
+              <a href="tel:09309842964" dir="ltr" style="color:var(--primary); font-weight:700;">09309842964</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <div style="font-weight:700; font-size:0.92rem;">محدوده فعالیت</div>
+              <div style="color:var(--text-muted); font-size:0.9rem;">مشهد — ارائه خدمات آموزشی به سراسر ایران</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <div>
+              <div style="font-weight:700; font-size:0.92rem;">صفحه رسمی اینستاگرام</div>
+              <a href="https://instagram.com/smohammadjavadm" target="_blank" rel="noopener" dir="ltr" style="color:var(--primary); font-weight:600;">@smohammadjavadm</a>
+            </div>
+          </div>
+
+          <div class="social-chips">
+            <a href="https://instagram.com/smohammadjavadm" target="_blank" rel="noopener" class="social-chip">اینستاگرام</a>
+            <a href="#contact" class="social-chip">تلگرام</a>
+            <a href="#contact" class="social-chip">یوتیوب</a>
+            <a href="#contact" class="social-chip">لینکدین</a>
+            <a href="#contact" class="social-chip">ایتا</a>
+            <a href="#contact" class="social-chip">روبیکا</a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-tabs">
+            <button type="button" class="form-tab active" data-form="consult">فرم درخواست مشاوره</button>
+            <button type="button" class="form-tab" data-form="contact">فرم تماس با ما</button>
+          </div>
+
+          <form id="leadForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="leadName">نام و نام خانوادگی</label>
+                <input type="text" id="leadName" class="form-control" placeholder="مثلاً: علی رضایی" required />
+              </div>
+              <div class="form-group">
+                <label for="leadPhone">شماره موبایل (جهت ارسال پیامک)</label>
+                <input type="tel" id="leadPhone" class="form-control" dir="ltr" placeholder="09xxxxxxxxx" required />
+              </div>
+            </div>
+
+            <div class="form-group" id="consultTopicWrap">
+              <label for="leadTopic">موضوع مشاوره</label>
+              <select id="leadTopic" class="form-control">
+                <option value="انتخاب دوره آموزشی تدوین">انتخاب دوره آموزشی مناسب</option>
+                <option value="تدوین ریلز و سوشال مدیا">آموزش تدوین ریلز و رشد در سوشال‌مدیا</option>
+                <option value="سفارش پروژه تدوین">سفارش پروژه تدوین ویدیو</option>
+                <option value="پشتیبانی دوره‌ها">پشتیبانی و راهنمایی فنی</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="leadMessage">توضیحات یا سوال شما</label>
+              <textarea id="leadMessage" class="form-control" placeholder="سطح فعلی، هدف یادگیری یا پیام خود را بنویسید..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="leadSubmitBtn">ثبت درخواست مشاوره</button>
+            <p class="form-note">این فرم آماده اتصال مستقیم به سیستم CRM و وب‌سرویس پیامک جهت اطلاع‌رسانی آنی به کارفرما و کاربر است.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Dark) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <div class="brand-logo">
+              <svg viewBox="0 0 44 44" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="8" width="28" height="28" rx="6" fill="#2563EB"/>
+                <polygon points="30,17 42,10 42,34 30,27" fill="#3B82F6"/>
+                <polygon points="13,16 23,22 13,28" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">موها استدیو</span>
+              <span class="brand-sub">mohastudio</span>
+            </div>
+          </div>
+          <div class="footer-meta">
+            <span>مشهد — خدمات آموزشی تدوین در سراسر ایران</span>
+            <a href="tel:09309842964" dir="ltr" style="width:fit-content;">09309842964</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>دسترسی سریع</h4>
+          <ul class="footer-links">
+            <li><a href="#store">فروشگاه دوره‌ها</a></li>
+            <li><a href="#services">معرفی خدمات</a></li>
+            <li><a href="#portfolio">نمونه‌کارها و گالری</a></li>
+            <li><a href="#about">درباره ما و تیم ما</a></li>
+            <li><a href="#contact">درخواست مشاوره و تماس با ما</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>شبکه‌های اجتماعی</h4>
+          <div class="footer-socials">
+            <a href="https://instagram.com/smohammadjavadm" target="_blank" rel="noopener" class="footer-social-btn" title="اینستاگرام">IG</a>
+            <a href="#contact" class="footer-social-btn" title="تلگرام">TG</a>
+            <a href="#contact" class="footer-social-btn" title="یوتیوب">YT</a>
+            <a href="#contact" class="footer-social-btn" title="لینکدین">IN</a>
+            <a href="#contact" class="footer-social-btn" title="ایتا">ایتا</a>
+            <a href="#contact" class="footer-social-btn" title="روبیکا">روبی</a>
+          </div>
+          <div style="font-size:0.86rem; color:var(--text-on-dark-muted);" dir="ltr">instagram: smohammadjavadm</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © تمامی حقوق برای موها استدیو (mohastudio) محفوظ است.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-overlay" id="cartOverlay">
+    <div class="drawer" role="dialog" aria-label="سبد خرید">
+      <div class="modal-header">
+        <h3>سبد خرید شما</h3>
+        <button class="close-btn" id="closeCartBtn" aria-label="بستن">×</button>
+      </div>
+      <div class="drawer-body" id="cartItemsWrap"></div>
+      <div class="drawer-footer">
+        <div class="discount-row">
+          <input type="text" id="discountInput" class="form-control" placeholder="کد تخفیف (مثلاً MOHA20)" />
+          <button class="btn btn-outline-dark btn-sm" id="applyDiscountBtn">اعمال</button>
+        </div>
+        <div class="summary-line">
+          <span>جمع کل دوره‌ها:</span>
+          <strong id="cartSubtotal">۰ تومان</strong>
+        </div>
+        <div class="summary-line" id="discountLine" style="display:none; color:var(--success);">
+          <span>تخفیف (۲۰٪):</span>
+          <strong id="cartDiscount">۰ تومان</strong>
+        </div>
+        <div class="summary-line summary-total">
+          <span>مبلغ قابل پرداخت:</span>
+          <strong id="cartTotal">۰ تومان</strong>
+        </div>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">پرداخت آنلاین از طریق درگاه بانکی</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Course Detail Modal -->
+  <div class="overlay" id="courseModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="cmTitle">جزئیات دوره</h3>
+        <button class="close-btn" onclick="closeModal('courseModal')">×</button>
+      </div>
+      <div class="modal-body" id="cmBody"></div>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="overlay" id="projectModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="pmTitle">جزئیات پروژه</h3>
+        <button class="close-btn" onclick="closeModal('projectModal')">×</button>
+      </div>
+      <div class="modal-body" id="pmBody"></div>
+    </div>
+  </div>
+
+  <!-- User Account & Simple Admin Panel Modal -->
+  <div class="overlay" id="accountModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="accountModalTitle">پنل کاربری موها استدیو</h3>
+        <button class="close-btn" onclick="closeModal('accountModal')">×</button>
+      </div>
+      <div class="modal-body" id="accountModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Floating Online Chat -->
+  <button class="chat-fab" id="chatFab" aria-label="چت آنلاین">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    چت آنلاین
+  </button>
+
+  <div class="chat-box" id="chatBox" role="dialog" aria-label="پشتیبانی آنلاین موها استدیو">
+    <div class="chat-head">
+      <div>
+        <div style="font-weight:700; font-size:0.92rem;">پشتیبانی آنلاین موها استدیو</div>
+        <div style="font-size:0.75rem; color:#94A3B8;">پاسخگویی سریع درباره دوره‌ها و مشاوره</div>
+      </div>
+      <button style="color:#FFFFFF; font-size:1.25rem;" id="closeChatBtn">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">سلام! به موها استدیو خوش آمدید. چطور می‌توانم در انتخاب دوره تدوین کمکتان کنم؟</div>
+    </div>
+    <div class="chat-quick">
+      <button type="button" onclick="sendQuickChat('دوره مناسب شروع تدوین کدام است؟')">شروع از صفر</button>
+      <button type="button" onclick="sendQuickChat('کد تخفیف دارید؟')">کد تخفیف</button>
+      <button type="button" onclick="sendQuickChat('نحوه دریافت فایل دوره‌ها چطور است؟')">دریافت فایل‌ها</button>
+    </div>
+    <form class="chat-input-row" id="chatForm">
+      <input type="text" id="chatInput" placeholder="پیام خود را بنویسید..." required />
+      <button type="submit" class="btn btn-primary btn-sm">ارسال</button>
+    </form>
+  </div>
+
+  <script>
+    // ---------- Data (Editable & Saved in LocalStorage) ----------
+    const defaultCourses = [
+      {
+        id: 'c1',
+        title: 'دوره تدوین ریلز',
+        category: 'reels',
+        categoryLabel: 'تدوین ریلز و سوشال',
+        price: 1900000,
+        duration: '۸ ساعت آموزش کاربردی',
+        level: 'مقدماتی تا متوسط',
+        excerpt: 'تکنیک‌های تدوین ریتمیک، هوک ۳ ثانیه اول، زیرنویس جذاب و افزایش واچ‌تایم ریلز اینستاگرام.',
+        theme: 'reels',
+        syllabus: [
+          'ساختار ویدیوهای وایرال و هوک ۳ ثانیه اول',
+          'تدوین ریتمیک با موبایل و سیستم',
+          'صداگذاری، افکت صوتی و زیرنویس پویا',
+          'خروجی استاندارد بدون افت کیفیت در اینستاگرام'
+        ]
+      },
+      {
+        id: 'c2',
+        title: 'دوره جامع تدوین',
+        category: 'pro',
+        categoryLabel: 'دوره جامع',
+        price: 3600000,
+        duration: '۲۲ ساعت + پروژه عملی',
+        level: 'صفر تا بازار کار',
+        excerpt: 'آموزش کامل تدوین ویدیو از نصب و تنظیمات تا رنگ‌شناسی، صداگذاری حرفه‌ای و تحویل پروژه مشتری.',
+        theme: 'pro',
+        syllabus: [
+          'آشنایی اصولی با تایم‌لاین و مدیریت پروژه',
+          'کات هوشمند، ترنزیشن‌های مدرن و کی‌فریم',
+          'اصلاح رنگ و نور سینمایی برای ویدیوها',
+          'نحوه قیمت‌گذاری و جذب پروژه تدوین'
+        ]
+      },
+      {
+        id: 'c3',
+        title: 'آموزش کاربردی شروع تدوین',
+        category: 'free',
+        categoryLabel: 'آموزش رایگان',
+        price: 0,
+        duration: '۳ ساعت رایگان',
+        level: 'مقدماتی',
+        excerpt: 'مجموعه ویدیوهای رایگان و کاربردی برای ورود سریع به دنیای تدوین بدون نیاز به پیش‌زمینه.',
+        theme: 'free',
+        syllabus: [
+          'معرفی نرم‌افزارهای تدوین موبایل و دسکتاپ',
+          'اولین پروژه تدوین در کمتر از ۳۰ دقیقه',
+          'نکات کلیدی انتخاب موزیک و ریتم ویدیو'
+        ]
+      },
+      {
+        id: 'c4',
+        title: 'ادیت حرفه‌ای ویدیو یوتیوب',
+        category: 'reels',
+        categoryLabel: 'تدوین ریلز و سوشال',
+        price: 2400000,
+        duration: '۱۲ ساعت آموزش',
+        level: 'متوسط',
+        excerpt: 'تدوین ولاگ و ویدیوهای آموزشی یوتیوب با تمرکز بر حفظ مخاطب، موشن‌تکست و تامنیل هماهنگ.',
+        theme: 'youtube',
+        syllabus: [
+          'ریتم‌دهی به ویدیوهای بلند یوتیوب',
+          'استفاده از B-Roll و موشن‌گرافیک ساده',
+          'تنظیم صدای گوینده و حذف نویز محیط'
+        ]
+      },
+      {
+        id: 'c5',
+        title: 'کارگاه رایگان زیرنویس و صداگذاری',
+        category: 'free',
+        categoryLabel: 'آموزش رایگان',
+        price: 0,
+        duration: '۹۰ دقیقه رایگان',
+        level: 'همه سطوح',
+        excerpt: 'آموزش سریع ساخت زیرنویس فارسی خوانا و استفاده اصولی از افکت‌های صوتی در ویدیوهای کوتاه.',
+        theme: 'audio',
+        syllabus: [
+          'انتخاب فونت خوانا و جای‌گذاری استاندارد زیرنویس',
+          'تنظیم بالانس صدای گوینده و موزیک پس‌زمینه',
+          'پکیج رایگان افکت‌های صوتی پرکاربرد'
+        ]
+      },
+      {
+        id: 'c6',
+        title: 'پکیج تدوین تیزر تبلیغاتی',
+        category: 'pro',
+        categoryLabel: 'دوره جامع',
+        price: 2900000,
+        duration: '۱۴ ساعت پروژه‌محور',
+        level: 'متوسط تا پیشرفته',
+        excerpt: 'تحلیل و اجرای گام‌به‌گام ۳ تیزر تبلیغاتی واقعی از فوتیج خام تا تحویل نهایی به برند.',
+        theme: 'commercial',
+        syllabus: [
+          'سناریوخوانی و دسته‌بندی فوتیج‌های تبلیغاتی',
+          'اسپیدرمپ، سینک با بیت موزیک و رنگ‌دهی تبلیغاتی',
+          'فایل‌های خام تمرینی برای ساخت نمونه‌کار'
+        ]
+      }
+    ];
+
+    const portfolioItems = [
+      {
+        id: 'p1',
+        title: 'تدوین تیزر تبلیغاتی',
+        tag: 'تیزر برند',
+        duration: '۴۵ ثانیه',
+        software: 'Premiere Pro & After Effects',
+        desc: 'تدوین ریتمیک با تمرکز بر نمایش جزئیات محصول، اصلاح رنگ سینمایی و صداگذاری اختصاصی برای کمپین اینستاگرام.',
+        colorA: '#1D4ED8',
+        colorB: '#0F172A'
+      },
+      {
+        id: 'p2',
+        title: 'تدوین مستند کوتاه',
+        tag: 'مستند و روایت',
+        duration: '۳ دقیقه و ۲۰ ثانیه',
+        software: 'Premiere Pro & DaVinci Resolve',
+        desc: 'روایت‌پردازی داستانی، تدوین مصاحبه، انتخاب موسیقی متناسب با فضای صحنه و گریدینگ رنگ گرم.',
+        colorA: '#0F766E',
+        colorB: '#111827'
+      },
+      {
+        id: 'p3',
+        title: 'ادیت ویدیو یوتیوب',
+        tag: 'محتوای آموزشی',
+        duration: '۱۲ دقیقه',
+        software: 'Premiere Pro',
+        desc: 'تدوین ویدیو آموزشی با گرافیک‌های توضیحی، کات‌های پرانرژی و بهینه‌سازی ساختار برای افزایش زمان تماشا.',
+        colorA: '#4338CA',
+        colorB: '#0B1324'
+      }
+    ];
+
+    // State
+    let courses = JSON.parse(localStorage.getItem('moha_courses') || 'null') || defaultCourses;
+    let cart = JSON.parse(localStorage.getItem('moha_cart') || '[]');
+    let orders = JSON.parse(localStorage.getItem('moha_orders') || '[]');
+    let currentUser = JSON.parse(localStorage.getItem('moha_user') || 'null');
+    let discountApplied = false;
+    let activeCategory = 'all';
+    let searchQuery = '';
+
+    // Helpers
+    function formatToman(amount) {
+      if (!amount || amount === 0) return 'رایگان';
+      return amount.toLocaleString('fa-IR') + ' تومان';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+    }
+
+    function saveState() {
+      localStorage.setItem('moha_courses', JSON.stringify(courses));
+      localStorage.setItem('moha_cart', JSON.stringify(cart));
+      localStorage.setItem('moha_orders', JSON.stringify(orders));
+      localStorage.setItem('moha_user', JSON.stringify(currentUser));
+    }
+
+    function makeCourseThumbSVG(theme) {
+      const palettes = {
+        reels: ['#1E3A8A', '#0284C7', '#38BDF8'],
+        pro: ['#0F172A', '#1D4ED8', '#60A5FA'],
+        free: ['#064E3B', '#059669', '#34D399'],
+        youtube: ['#312E81', '#2563EB', '#F43F5E'],
+        audio: ['#1E293B', '#0D9488', '#2DD4BF'],
+        commercial: ['#172554', '#4F46E5', '#F59E0B']
+      };
+      const [c1, c2, c3] = palettes[theme] || palettes.pro;
+
+      if (theme === 'reels') {
+        return `
+          <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="250" fill="${c1}"/>
+            <rect x="0" y="185" width="400" height="65" fill="#0B1324" opacity="0.65"/>
+            <rect x="150" y="22" width="100" height="196" rx="14" fill="#090D16" stroke="#64748B" stroke-width="3"/>
+            <rect x="158" y="34" width="84" height="132" rx="6" fill="${c2}"/>
+            <polygon points="190,82 216,98 190,114" fill="#FFFFFF"/>
+            <rect x="158" y="174" width="84" height="10" rx="3" fill="${c3}"/>
+            <rect x="158" y="190" width="58" height="10" rx="3" fill="#2563EB"/>
+            <rect x="34" y="140" width="82" height="54" rx="8" fill="#111827" stroke="#334155"/>
+            <circle cx="75" cy="167" r="16" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+            <rect x="284" y="65" width="82" height="12" rx="4" fill="#334155"/>
+            <rect x="284" y="88" width="60" height="12" rx="4" fill="${c3}" opacity="0.8"/>
+          </svg>`;
+      }
+
+      return `
+        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g_${theme}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${c1}"/>
+              <stop offset="100%" stop-color="${c2}"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="250" fill="url(#g_${theme})"/>
+          <rect x="52" y="26" width="296" height="176" rx="10" fill="#0B1324" stroke="#334155" stroke-width="2"/>
+          <rect x="64" y="38" width="166" height="96" rx="6" fill="#1E293B"/>
+          <polygon points="136,70 166,86 136,102" fill="${c3}"/>
+          <rect x="238" y="38" width="98" height="96" rx="6" fill="#111827"/>
+          <rect x="248" y="50" width="78" height="10" rx="3" fill="${c3}" opacity="0.85"/>
+          <rect x="248" y="68" width="56" height="8" rx="3" fill="#475569"/>
+          <rect x="248" y="84" width="68" height="8" rx="3" fill="#475569"/>
+          <rect x="248" y="106" width="78" height="16" rx="4" fill="#2563EB"/>
+          <rect x="64" y="144" width="272" height="46" rx="6" fill="#111827"/>
+          <rect x="74" y="154" width="94" height="10" rx="3" fill="${c3}"/>
+          <rect x="176" y="154" width="146" height="10" rx="3" fill="#3B82F6"/>
+          <rect x="74" y="170" width="248" height="10" rx="3" fill="#10B981" opacity="0.8"/>
+          <line x1="196" y1="144" x2="196" y2="190" stroke="#EF4444" stroke-width="2"/>
+          <rect x="172" y="202" width="56" height="18" fill="#334155"/>
+          <rect x="142" y="218" width="116" height="8" rx="4" fill="#475569"/>
+        </svg>`;
+    }
+
+    // ---------- Render Courses ----------
+    function renderCourses() {
+      const grid = document.getElementById('coursesGrid');
+      const filtered = courses.filter(c => {
+        const matchCat = activeCategory === 'all' || c.category === activeCategory;
+        const q = searchQuery.trim().toLowerCase();
+        const matchSearch = !q || c.title.toLowerCase().includes(q) || c.excerpt.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = '<p style="grid-column:1/-1; text-align:center; color:var(--text-muted); padding:28px;">دوره‌ای با این مشخصات پیدا نشد.</p>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(c => {
+        const isFree = c.price === 0;
+        const inCart = cart.some(item => item.id === c.id);
+        return `
+          <article class="course-card">
+            <div class="course-thumb">
+              ${makeCourseThumbSVG(c.theme)}
+              <span class="course-badge ${isFree ? 'free' : ''}">${c.categoryLabel}</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>${c.duration}</span>
+                <span>${c.level}</span>
+              </div>
+              <h3 class="course-title">${c.title}</h3>
+              <p class="course-excerpt">${c.excerpt}</p>
+              <div class="course-price-row">
+                <span style="font-size:0.82rem; color:var(--text-muted);">شهریه دوره:</span>
+                <span class="course-price ${isFree ? 'free' : ''}">${formatToman(c.price)}</span>
+              </div>
+              <div class="course-actions">
+                ${isFree
+                  ? `<button class="btn btn-primary btn-sm" onclick="accessFreeCourse('${c.id}')">دریافت رایگان</button>`
+                  : `<button class="btn btn-primary btn-sm" onclick="addToCart('${c.id}')">${inCart ? 'در سبد خرید ✓' : 'افزودن به سبد خرید'}</button>`
+                }
+                <button class="btn btn-outline-dark btn-sm" onclick="openCourseDetail('${c.id}')">سرفصل‌ها</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ---------- Render Portfolio ----------
+    function renderPortfolio() {
+      const grid = document.getElementById('portfolioGrid');
+      grid.innerHTML = portfolioItems.map(p => `
+        <article class="portfolio-card" onclick="openProjectDetail('${p.id}')">
+          <div class="portfolio-thumb">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="pg_${p.id}" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="${p.colorA}"/>
+                  <stop offset="100%" stop-color="${p.colorB}"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="250" fill="url(#pg_${p.id})"/>
+              <rect x="28" y="28" width="344" height="194" rx="10" fill="rgba(11,19,36,0.45)" stroke="rgba(255,255,255,0.14)"/>
+              <rect x="44" y="180" width="312" height="8" rx="4" fill="rgba(255,255,255,0.2)"/>
+              <rect x="44" y="180" width="142" height="8" rx="4" fill="#3B82F6"/>
+              <text x="52" y="208" fill="#CBD5E1" font-size="12" font-family="sans-serif">00:18 / ${p.duration}</text>
+            </svg>
+            <div class="play-circle">
+              <div class="play-icon-wrap">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>${p.title}</h3>
+            <span class="portfolio-tag">${p.tag}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ---------- Course & Project Modals ----------
+    function openCourseDetail(id) {
+      const c = courses.find(x => x.id === id);
+      if (!c) return;
+      document.getElementById('cmTitle').textContent = c.title;
+      document.getElementById('cmBody').innerHTML = `
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+          <span class="badge-pill">${c.categoryLabel}</span>
+          <span class="badge-pill">${c.duration}</span>
+          <span class="badge-pill">${c.level}</span>
+        </div>
+        <p style="color:var(--text-muted); margin-bottom:16px;">${c.excerpt}</p>
+        <h4 style="font-size:0.98rem; font-weight:700;">سرفصل‌های آموزشی دوره:</h4>
+        <ul class="syllabus-list">
+          ${c.syllabus.map((s, i) => `<li><span>${i + 1}. ${s}</span><span style="color:var(--primary); font-size:0.8rem;">ویدیو + فایل تمرین</span></li>`).join('')}
+        </ul>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; border-top:1px solid var(--border-light); padding-top:16px;">
+          <div>
+            <div style="font-size:0.8rem; color:var(--text-muted);">مبلغ ثبت‌نام</div>
+            <div style="font-size:1.15rem; font-weight:800;">${formatToman(c.price)}</div>
+          </div>
+          ${c.price === 0
+            ? `<button class="btn btn-primary" onclick="accessFreeCourse('${c.id}'); closeModal('courseModal');">افزودن به پنل کاربری (رایگان)</button>`
+            : `<button class="btn btn-primary" onclick="addToCart('${c.id}'); closeModal('courseModal'); openCart();">افزودن به سبد خرید</button>`
+          }
+        </div>
+      `;
+      openModal('courseModal');
+    }
+
+    function openProjectDetail(id) {
+      const p = portfolioItems.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('pmTitle').textContent = p.title;
+      document.getElementById('pmBody').innerHTML = `
+        <div style="background:#0B1324; color:#FFFFFF; border-radius:12px; padding:34px 20px; text-align:center; margin-bottom:18px;">
+          <div style="font-size:0.85rem; color:#93C5FD; margin-bottom:8px;">پیش‌نمایش ویدیو نمونه‌کار (${p.duration})</div>
+          <div style="font-size:1.1rem; font-weight:700; margin-bottom:10px;">${p.title}</div>
+          <div style="font-size:0.84rem; color:#94A3B8;">در نسخه نهایی، ویدیوی واقعی (آپارات، یوتیوب یا فایل MP4 روی هاست) در این کادر پخش می‌شود.</div>
+        </div>
+        <p style="color:var(--text-muted); margin-bottom:16px;">${p.desc}</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:18px;">
+          <div style="background:var(--bg-light); padding:12px; border-radius:8px; font-size:0.86rem;">
+            <strong style="display:block; margin-bottom:4px;">نرم‌افزارهای استفاده‌شده</strong>
+            <span dir="ltr">${p.software}</span>
+          </div>
+          <div style="background:var(--bg-light); padding:12px; border-radius:8px; font-size:0.86rem;">
+            <strong style="display:block; margin-bottom:4px;">دسته‌بندی پروژه</strong>
+            <span>${p.tag}</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-block" onclick="closeModal('projectModal')">درخواست مشاوره یا سفارش پروژه مشابه</a>
+      `;
+      openModal('projectModal');
+    }
+
+    // ---------- Cart & Checkout ----------
+    function addToCart(courseId) {
+      const c = courses.find(x => x.id === courseId);
+      if (!c) return;
+      if (cart.some(item => item.id === courseId)) {
+        showToast('این دوره قبلاً به سبد خرید اضافه شده است.');
+        openCart();
+        return;
+      }
+      cart.push({ id: c.id, title: c.title, price: c.price });
+      saveState();
+      updateCartUI();
+      renderCourses();
+      showToast(`«${c.title}» به سبد خرید اضافه شد.`);
+    }
+
+    function accessFreeCourse(courseId) {
+      const c = courses.find(x => x.id === courseId);
+      if (!c) return;
+      if (!orders.some(o => o.items.some(i => i.id === courseId))) {
+        orders.unshift({
+          id: 'FREE-' + Math.floor(1000 + Math.random() * 9000),
+          date: new Date().toLocaleDateString('fa-IR'),
+          total: 0,
+          items: [{ id: c.id, title: c.title, price: 0 }]
+        });
+        saveState();
+      }
+      showToast(`دسترسی رایگان به «${c.title}» در پنل کاربری فعال شد.`);
+      openAccountModal('courses');
+    }
+
+    function removeFromCart(courseId) {
+      cart = cart.filter(item => item.id !== courseId);
+      saveState();
+      updateCartUI();
+      renderCourses();
+    }
+
+    function updateCartUI() {
+      document.getElementById('cartCount').textContent = cart.length;
+      const wrap = document.getElementById('cartItemsWrap');
+      if (!cart.length) {
+        wrap.innerHTML = '<p style="text-align:center; color:var(--text-muted); padding:32px 10px;">سبد خرید شما در حال حاضر خالی است.</p>';
+      } else {
+        wrap.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <div>
+              <div class="cart-item-title">${item.title}</div>
+              <div class="cart-item-price">${formatToman(item.price)}</div>
+            </div>
+            <button class="btn btn-outline-dark btn-sm" style="color:var(--danger);" onclick="removeFromCart('${item.id}')">حذف</button>
+          </div>
+        `).join('');
+      }
+
+      const subtotal = cart.reduce((sum, i) => sum + i.price, 0);
+      const discount = discountApplied ? Math.round(subtotal * 0.2) : 0;
+      const total = Math.max(0, subtotal - discount);
+
+      document.getElementById('cartSubtotal').textContent = formatToman(subtotal);
+      document.getElementById('discountLine').style.display = discountApplied && subtotal > 0 ? 'flex' : 'none';
+      document.getElementById('cartDiscount').textContent = discount.toLocaleString('fa-IR') + ' تومان';
+      document.getElementById('cartTotal').textContent = total === 0 && subtotal === 0 ? '۰ تومان' : formatToman(total);
+    }
+
+    function openCart() {
+      updateCartUI();
+      document.getElementById('cartOverlay').classList.add('open');
+    }
+
+    function closeCart() {
+      document.getElementById('cartOverlay').classList.remove('open');
+    }
+
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    document.getElementById('cartOverlay').addEventListener('click', e => {
+      if (e.target.id === 'cartOverlay') closeCart();
+    });
+
+    document.getElementById('applyDiscountBtn').addEventListener('click', () => {
+      const code = document.getElementById('discountInput').value.trim().toUpperCase();
+      if (code === 'MOHA20') {
+        discountApplied = true;
+        updateCartUI();
+        showToast('کد تخفیف ۲۰٪ (MOHA20) با موفقیت اعمال شد.');
+      } else {
+        discountApplied = false;
+        updateCartUI();
+        showToast('کد تخفیف نامعتبر است. از کد نمونه MOHA20 استفاده کنید.');
+      }
+    });
+
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      if (!cart.length) {
+        showToast('ابتدا حداقل یک دوره به سبد خرید اضافه کنید.');
+        return;
+      }
+      const subtotal = cart.reduce((sum, i) => sum + i.price, 0);
+      const total = discountApplied ? Math.round(subtotal * 0.8) : subtotal;
+      const orderId = 'MS-' + Math.floor(10000 + Math.random() * 90000);
+      orders.unshift({
+        id: orderId,
+        date: new Date().toLocaleDateString('fa-IR'),
+        total,
+        items: [...cart]
+      });
+      cart = [];
+      discountApplied = false;
+      document.getElementById('discountInput').value = '';
+      saveState();
+      updateCartUI();
+      renderCourses();
+      closeCart();
+      showToast(`پرداخت آنلاین با کد پیگیری ${orderId} شبیه‌سازی شد و دوره‌ها به پنل شما اضافه شدند.`);
+      openAccountModal('courses');
+    });
+
+    // ---------- Account & Simple Admin Panel ----------
+    function updateAccountBtn() {
+      document.getElementById('accountBtnLabel').textContent = currentUser ? currentUser.name : 'ورود / ثبت‌نام';
+    }
+
+    function openAccountModal(defaultTab = 'courses') {
+      renderAccountModal(defaultTab);
+      openModal('accountModal');
+    }
+
+    function renderAccountModal(activeTab = 'courses') {
+      const body = document.getElementById('accountModalBody');
+      const title = document.getElementById('accountModalTitle');
+
+      if (!currentUser && activeTab !== 'admin') {
+        title.textContent = 'ورود یا ثبت‌نام در موها استدیو';
+        body.innerHTML = `
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:16px;">
+            با شماره موبایل وارد شوید تا به دوره‌های خریداری‌شده، فایل‌های تمرینی و تاریخچه سفارش‌ها دسترسی داشته باشید.
+          </p>
+          <form id="loginForm">
+            <div class="form-group">
+              <label>نام و نام خانوادگی</label>
+              <input type="text" id="loginName" class="form-control" placeholder="مثلاً: محمدجواد موسوی" required />
+            </div>
+            <div class="form-group">
+              <label>شماره موبایل</label>
+              <input type="tel" id="loginPhone" class="form-control" dir="ltr" placeholder="09309842964" required />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">ورود به حساب کاربری</button>
+          </form>
+          <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border-light); text-align:center;">
+            <button class="service-link" onclick="renderAccountModal('admin')">مشاهده دمو پنل مدیریت ساده (افزودن دوره)</button>
+          </div>
+        `;
+        document.getElementById('loginForm').addEventListener('submit', e => {
+          e.preventDefault();
+          currentUser = {
+            name: document.getElementById('loginName').value.trim(),
+            phone: document.getElementById('loginPhone').value.trim()
+          };
+          saveState();
+          updateAccountBtn();
+          showToast(`خوش آمدید ${currentUser.name}!`);
+          renderAccountModal('courses');
+        });
+        return;
+      }
+
+      title.textContent = currentUser ? `پنل کاربری — ${currentUser.name}` : 'پنل مدیریت ساده موها استدیو';
+      const ownedCourses = [];
+      orders.forEach(o => o.items.forEach(i => {
+        if (!ownedCourses.some(x => x.id === i.id)) ownedCourses.push(i);
+      }));
+
+      let tabContent = '';
+      if (activeTab === 'courses') {
+        tabContent = ownedCourses.length
+          ? ownedCourses.map(c => `
+              <div class="cart-item">
+                <div>
+                  <div class="cart-item-title">${c.title}</div>
+                  <div class="cart-item-price">وضعیت: دسترسی کامل فعال</div>
+                </div>
+                <button class="btn btn-outline-dark btn-sm" onclick="downloadPracticeFile('${c.title}')">دانلود فایل تمرین</button>
+              </div>
+            `).join('')
+          : '<p style="color:var(--text-muted); padding:16px 0;">هنوز دوره‌ای ثبت‌نام نکرده‌اید. می‌توانید از فروشگاه دوره‌های رایگان یا تخصصی را انتخاب کنید.</p>';
+      } else if (activeTab === 'orders') {
+        tabContent = orders.length
+          ? orders.map(o => `
+              <div class="cart-item">
+                <div>
+                  <div class="cart-item-title">سفارش ${o.id} — ${o.date}</div>
+                  <div class="cart-item-price">${o.items.map(i => i.title).join('، ')}</div>
+                </div>
+                <strong style="font-size:0.88rem;">${formatToman(o.total)}</strong>
+              </div>
+            `).join('')
+          : '<p style="color:var(--text-muted); padding:16px 0;">سفارشی ثبت نشده است.</p>';
+      } else if (activeTab === 'admin') {
+        tabContent = `
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">
+            این بخش نمونه‌ای از پنل مدیریت ساده برای افراد غیرمتخصص است؛ هر دوره‌ای اینجا ثبت کنید بلافاصله در فروشگاه سایت نمایش داده می‌شود.
+          </p>
+          <form id="addCourseForm">
+            <div class="form-group">
+              <label>عنوان دوره جدید</label>
+              <input type="text" id="ncTitle" class="form-control" placeholder="مثلاً: دوره اصلاح رنگ موبایل" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>دسته‌بندی</label>
+                <select id="ncCat" class="form-control">
+                  <option value="reels">تدوین ریلز و سوشال</option>
+                  <option value="pro">دوره‌های جامع</option>
+                  <option value="free">آموزش رایگان</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>قیمت (تومان — صفر برای رایگان)</label>
+                <input type="number" id="ncPrice" class="form-control" min="0" value="1500000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>توضیح کوتاه دوره</label>
+              <textarea id="ncExcerpt" class="form-control" placeholder="توضیح مختصر درباره خروجی دوره..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">انتشار فوری دوره در سایت</button>
+          </form>
+        `;
+      }
+
+      body.innerHTML = `
+        <div class="panel-tabs">
+          <button class="panel-tab ${activeTab === 'courses' ? 'active' : ''}" onclick="renderAccountModal('courses')">دوره‌های من (${ownedCourses.length})</button>
+          <button class="panel-tab ${activeTab === 'orders' ? 'active' : ''}" onclick="renderAccountModal('orders')">سفارش‌ها (${orders.length})</button>
+          <button class="panel-tab ${activeTab === 'admin' ? 'active' : ''}" onclick="renderAccountModal('admin')">پنل مدیریت (افزودن دوره)</button>
+          ${currentUser ? `<button class="panel-tab" style="margin-right:auto; color:var(--danger);" onclick="logoutUser()">خروج</button>` : ''}
+        </div>
+        <div>${tabContent}</div>
+      `;
+
+      const addForm = document.getElementById('addCourseForm');
+      if (addForm) {
+        addForm.addEventListener('submit', e => {
+          e.preventDefault();
+          const cat = document.getElementById('ncCat').value;
+          const catLabels = { reels: 'تدوین ریلز و سوشال', pro: 'دوره جامع', free: 'آموزش رایگان' };
+          const priceVal = cat === 'free' ? 0 : Number(document.getElementById('ncPrice').value || 0);
+          courses.unshift({
+            id: 'c_' + Date.now(),
+            title: document.getElementById('ncTitle').value.trim(),
+            category: priceVal === 0 ? 'free' : cat,
+            categoryLabel: priceVal === 0 ? 'آموزش رایگان' : catLabels[cat],
+            price: priceVal,
+            duration: 'دوره جدید',
+            level: 'کاربردی',
+            excerpt: document.getElementById('ncExcerpt').value.trim(),
+            theme: priceVal === 0 ? 'free' : cat,
+            syllabus: ['جلسه اول: معرفی و نقشه راه', 'جلسه دوم: اجرای عملی پروژه', 'جلسه سوم: نکات حرفه‌ای و فایل تمرین']
+          });
+          saveState();
+          renderCourses();
+          closeModal('accountModal');
+          showToast('دوره جدید با موفقیت به فروشگاه سایت اضافه شد.');
+          document.getElementById('store').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+    }
+
+    function logoutUser() {
+      currentUser = null;
+      saveState();
+      updateAccountBtn();
+      closeModal('accountModal');
+      showToast('از حساب کاربری خارج شدید.');
+    }
+
+    function downloadPracticeFile(courseTitle) {
+      const content = `موها استدیو (mohastudio)\nفایل راهنما و تمرین دوره: ${courseTitle}\nشماره پشتیبانی: 09309842964\nاینستاگرام: @smohammadjavadm\n`;
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'mohastudio-course-guide.txt';
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast('فایل راهنما و تمرین دوره دانلود شد.');
+    }
+
+    document.getElementById('downloadCatalogBtn').addEventListener('click', () => {
+      const catalog = [
+        'معرفی برند و کاتالوگ خدمات آموزشی موها استدیو (mohastudio)',
+        '==================================================',
+        'حوزه فعالیت: آموزش رایگان و فروش دوره‌های تخصصی تدوین',
+        'شهر: مشهد (ارائه خدمات به سراسر ایران)',
+        'شماره تماس: 09309842964',
+        'اینستاگرام: @smohammadjavadm',
+        '',
+        'فهرست دوره‌ها:',
+        ...courses.map((c, idx) => `${idx + 1}. ${c.title} — ${formatToman(c.price)} (${c.duration})`)
+      ].join('\n');
+      const blob = new Blob([catalog], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'mohastudio-catalog.txt';
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast('فایل معرفی برند و کاتالوگ دوره‌ها دانلود شد.');
+    });
+
+    // ---------- Modals & Navigation Helpers ----------
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    document.querySelectorAll('.overlay').forEach(ov => {
+      ov.addEventListener('click', e => {
+        if (e.target === ov) ov.classList.remove('open');
+      });
+    });
+
+    document.getElementById('openAccountBtn').addEventListener('click', () => openAccountModal('courses'));
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileMenuBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileNav.classList.remove('open'));
+    });
+
+    // ---------- Filters & Search ----------
+    document.querySelectorAll('.filter-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeCategory = tab.dataset.cat;
+        renderCourses();
+      });
+    });
+
+    function filterCoursesFromService(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.filter-tab').forEach(t => {
+        t.classList.toggle('active', t.dataset.cat === cat);
+      });
+      renderCourses();
+      document.getElementById('store').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('courseSearch').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      renderCourses();
+    });
+
+    // ---------- Lead / Consultation Form ----------
+    let activeFormMode = 'consult';
+    document.querySelectorAll('.form-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.form-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeFormMode = tab.dataset.form;
+        document.getElementById('consultTopicWrap').style.display = activeFormMode === 'consult' ? 'block' : 'none';
+        document.getElementById('leadSubmitBtn').textContent = activeFormMode === 'consult' ? 'ثبت درخواست مشاوره' : 'ارسال پیام به موها استدیو';
+      });
+    });
+
+    document.getElementById('leadForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('leadName').value.trim();
+      showToast(`${name} عزیز، درخواست شما ثبت شد. پیامک تایید ارسال و در CRM ذخیره می‌شود.`);
+      e.target.reset();
+    });
+
+    // ---------- Online Chat Widget ----------
+    const chatBox = document.getElementById('chatBox');
+    document.getElementById('chatFab').addEventListener('click', () => chatBox.classList.toggle('open'));
+    document.getElementById('closeChatBtn').addEventListener('click', () => chatBox.classList.remove('open'));
+
+    function appendChat(text, sender) {
+      const wrap = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      div.className = 'chat-msg ' + sender;
+      div.textContent = text;
+      wrap.appendChild(div);
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+
+    function replyChat(userText) {
+      let reply = 'پیام شما دریافت شد! برای پاسخگویی فوری می‌توانید با شماره 09309842964 تماس بگیرید یا فرم مشاوره را ثبت کنید.';
+      if (userText.includes('شروع') || userText.includes('صفر')) {
+        reply = 'برای شروع از صفر، پیشنهاد ما ابتدا دیدن «آموزش کاربردی شروع تدوین» (رایگان) و سپس ثبت‌نام در «دوره جامع تدوین» یا «دوره تدوین ریلز» است.';
+      } else if (userText.includes('تخفیف')) {
+        reply = 'بله! در این نسخه نمونه می‌توانید کد MOHA20 را در سبد خرید وارد کنید و ۲۰٪ تخفیف بگیرید.';
+      } else if (userText.includes('فایل') || userText.includes('دریافت')) {
+        reply = 'بلافاصله پس از پرداخت آنلاین، ویدیوها و فایل‌های تمرینی دوره در پنل کاربری شما فعال و قابل دانلود می‌شوند.';
+      }
+      setTimeout(() => appendChat(reply, 'bot'), 450);
+    }
+
+    function sendQuickChat(text) {
+      appendChat(text, 'user');
+      replyChat(text);
+    }
+
+    document.getElementById('chatForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const val = input.value.trim();
+      if (!val) return;
+      appendChat(val, 'user');
+      input.value = '';
+      replyChat(val);
+    });
+
+    // ---------- Init ----------
+    renderCourses();
+    renderPortfolio();
+    updateCartUI();
+    updateAccountBtn();
+  </script>
+</body>
+</html>
